@@ -1308,7 +1308,7 @@ main .work-info-row > span { font-size: 17px !important; line-height: 1.9; }
 /* Two-line badge label with readable type and no filled background. */
 @media (min-width: 561px) {
   .hero-visual .experience-badge span {
-    font-size: clamp(9px, .9vw, 11px);
+    font-size: clamp(10px, 1vw, 12px);
     line-height: 1.25;
     letter-spacing: .04em;
     white-space: normal;
