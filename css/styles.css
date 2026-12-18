@@ -1257,9 +1257,9 @@ main .work-info-row > span { font-size: 17px !important; line-height: 1.9; }
 
 /* Keep each hero heading line on one row at the screenshot scale */
 @media (min-width: 801px) {
-  .hero-inner { width: 82%; max-width: 1280px; padding-right: clamp(12px, 2vw, 36px); }
-  .hero-visual { width: 15%; height: min(500px, 56vh); right: 4%; }
-  .hero h1 { font-size: clamp(30px, 4vw, 48px); letter-spacing: 0; white-space: nowrap; }
+  .hero-inner { width: 58%; max-width: 800px; padding-right: clamp(12px, 2vw, 36px); }
+  .hero-visual { width: min(24%, 360px); height: auto; aspect-ratio: 4 / 5; right: 6%; }
+  .hero h1 { font-size: clamp(27px, 3.4vw, 48px); letter-spacing: 0; white-space: nowrap; }
 }
 @media (min-width: 561px) and (max-width: 800px) {
   .hero-inner { width: 72%; padding-right: 10px; }
@@ -1303,3 +1303,17 @@ main .work-info-row > span { font-size: 17px !important; line-height: 1.9; }
 /* Three-line mobile headline breaks. */
 .mobile-title-break { display: none; }
 @media (max-width: 560px) { .mobile-title-break { display: inline; } }
+
+
+/* Keep the white badge label legible and contained within the blue circle. */
+@media (min-width: 561px) {
+  .hero-visual .experience-badge span {
+    font-size: clamp(5px, .62vw, 7px);
+    line-height: 1.15;
+    letter-spacing: .01em;
+    white-space: nowrap;
+    padding: 2px 4px;
+    border-radius: 3px;
+    background: #003366;
+  }
+}
