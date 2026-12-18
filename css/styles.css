@@ -1298,3 +1298,8 @@ main .work-info-row > span { font-size: 17px !important; line-height: 1.9; }
   .hero-copy { font-size: 16px; line-height: 1.9; }
   .works { padding-top: 32px; }
 }
+
+
+/* Three-line mobile headline breaks. */
+.mobile-title-break { display: none; }
+@media (max-width: 560px) { .mobile-title-break { display: inline; } }
