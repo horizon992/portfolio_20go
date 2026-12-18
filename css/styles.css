@@ -305,7 +305,7 @@ h1, h2, h3, p { margin-top: 0; }
 /* One-line hero statement, stronger copy, and clear section transition */
 .hero-inner { width: 64%; max-width: 780px; }
 .hero-visual { width: 32%; right: 5%; }
-.hero h1 { white-space: nowrap; font-size: clamp(28px, 4vw, 48px); letter-spacing: .015em; }
+.hero h1 { font-size: clamp(28px, 4vw, 48px); letter-spacing: .015em; }
 .hero-copy { max-width: 660px; color: #39464b; font-size: 18px; line-height: 2; }
 .hero { border-bottom: 2px solid #b6d2de; }
 .works.section-grid { background-color: #e6f3f8; background-image: linear-gradient(rgba(0,51,102,.11) 1px, transparent 1px), linear-gradient(90deg, rgba(0,51,102,.11) 1px, transparent 1px); border-bottom: 1px solid #b6d2de; }
@@ -1249,3 +1249,38 @@ main .work-info-row > span { font-size: 17px !important; line-height: 1.9; }
 
 
 
+
+
+/* Web design blue accent for the hero label */
+.hero-eyebrow { color: #3300cc; }
+.hero-eyebrow span { background: #3300cc; }
+
+/* Keep each hero heading line on one row while preserving the hero image */
+@media (min-width: 801px) {
+  .hero-inner { width: 68%; max-width: 1100px; padding-right: clamp(12px, 2vw, 36px); }
+  .hero-visual { width: 22%; height: min(500px, 56vh); right: 4%; }
+  .hero h1 { font-size: clamp(15px, 2.35vw, 34px); letter-spacing: 0; white-space: nowrap; }
+}
+@media (min-width: 561px) and (max-width: 800px) {
+  .hero-inner { width: 72%; padding-right: 10px; }
+  .hero-visual { width: 20%; height: min(360px, 48vh); right: 3%; }
+  .hero h1 { font-size: clamp(15px, 2.35vw, 19px); letter-spacing: 0; white-space: nowrap; }
+}
+@media (max-width: 560px) {
+  .hero-inner { width: 100%; padding-right: 0; }
+  .hero h1 { font-size: clamp(12px, 3.8vw, 21px); letter-spacing: 0; white-space: nowrap; }
+}
+
+
+
+
+/* Indent the second hero headline line and anchor the badge inside the image */
+.hero-heading-second { display: inline-block; margin-left: 1em; }
+.hero-visual .experience-badge {
+  left: 10px;
+  right: auto;
+  bottom: 10px;
+  width: min(122px, 72%);
+  height: auto;
+  aspect-ratio: 1;
+}
